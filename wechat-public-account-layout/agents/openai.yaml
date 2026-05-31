@@ -1,0 +1,7 @@
+interface:
+  display_name: "微信公众号排版"
+  short_description: "为定稿长文生成公众号可复制排版稿和配图位处理"
+  default_prompt: "Use $wechat-public-account-layout to format this finalized article for WeChat Official Account publishing."
+
+policy:
+  allow_implicit_invocation: true
